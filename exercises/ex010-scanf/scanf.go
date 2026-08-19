@@ -1,13 +1,13 @@
-package main
+package main;
 
-import "fmt"
+import "fmt";
 
 func main()  {
-	var name string
+	var name string;
 
-	fmt.Printf("Insert your name: ")
-	fmt.Scanf("%s", &name)
+	fmt.Printf("Insert your name: ");
+	fmt.Scanf("%s", &name);
 
 
-	fmt.Printf("Your name is %s\n", name)
+	fmt.Printf("Your name is %s\n", name);
 }

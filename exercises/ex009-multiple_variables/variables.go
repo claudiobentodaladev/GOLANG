@@ -1,12 +1,12 @@
-package main
+package main;
 
-import "fmt"
+import "fmt";
 
 func main() {
 	var (
-		a = 3
-		b = 2
+		a = 3;
+		b = 2;
 	)
 
-	fmt.Printf("%d + %d = %d\n", a, b, a+b)
+	fmt.Printf("%d + %d = %d\n", a, b, a+b);
 }

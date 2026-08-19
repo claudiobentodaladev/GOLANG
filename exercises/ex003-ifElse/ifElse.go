@@ -1,13 +1,13 @@
-package main
+package main;
 
-import "fmt"
+import "fmt";
 
 func main() {
-	age := 17
+	age := 17;
 
 	if age > 18 {
-		fmt.Println("You are adult!!!")
+		fmt.Println("You are adult!!!");
 	} else {
-		fmt.Println("You are not adult")
+		fmt.Println("You are not adult");
 	}
 }
